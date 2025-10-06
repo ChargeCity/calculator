@@ -16,6 +16,7 @@ import {
 import { useCurrency } from '../contexts/CurrencyContext';
 
 const ROIResults = ({ results }) => {
+  const { formatCurrency } = useCurrency();
   if (!results) {
     return (
       <Card className="border-2 border-dashed border-slate-200">
