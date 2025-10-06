@@ -4,6 +4,7 @@ import { Input } from './ui/input';
 import { Label } from './ui/label';
 import { Separator } from './ui/separator';
 import { Plug, Wrench, Zap, Building } from 'lucide-react';
+import { useCurrency } from '../contexts/CurrencyContext';
 
 const CostInputs = ({ costData, setCostData }) => {
   const updateCostData = (category, field, value) => {
