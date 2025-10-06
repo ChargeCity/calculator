@@ -10,11 +10,12 @@ import { useCurrency } from '../contexts/CurrencyContext';
 const RevenueInputs = ({ revenueData, setRevenueData }) => {
   const { getCurrencySymbol, formatCurrencyInput, convertInputToUSD } = useCurrency();
   const updatePricing = (field, value) => {
+    const usdValue = field === 'membershipFee' ? convertInputToUSD(parseFloat(value) || 0) : parseFloat(value) || 0;
     setRevenueData(prev => ({
       ...prev,
       pricing: {
         ...prev.pricing,
-        [field]: parseFloat(value) || 0
+        [field]: usdValue
       }
     }));
   };
