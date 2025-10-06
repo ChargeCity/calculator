@@ -75,9 +75,12 @@ const EVCalculator = () => {
                 <p className="text-slate-600">ROI & Cost Calculator</p>
               </div>
             </div>
-            <Badge variant="secondary" className="bg-emerald-100 text-emerald-800">
-              Beta Version
-            </Badge>
+            <div className="flex items-center gap-4">
+              <CurrencySelector />
+              <Badge variant="secondary" className="bg-emerald-100 text-emerald-800">
+                Beta Version
+              </Badge>
+            </div>
           </div>
         </div>
       </header>
