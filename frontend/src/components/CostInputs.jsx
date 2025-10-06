@@ -9,23 +9,25 @@ import { useCurrency } from '../contexts/CurrencyContext';
 const CostInputs = ({ costData, setCostData }) => {
   const { getCurrencySymbol, formatCurrencyInput, convertInputToUSD } = useCurrency();
   const updateCostData = (category, field, value) => {
+    const usdValue = convertInputToUSD(parseFloat(value) || 0);
     setCostData(prev => ({
       ...prev,
       [category]: {
         ...prev[category],
-        [field]: parseFloat(value) || 0
+        [field]: usdValue
       }
     }));
   };
 
   const updateEquipmentData = (type, field, value) => {
+    const usdValue = field === 'quantity' ? (parseFloat(value) || 0) : convertInputToUSD(parseFloat(value) || 0);
     setCostData(prev => ({
       ...prev,
       equipment: {
         ...prev.equipment,
         [type]: {
           ...prev.equipment[type],
-          [field]: parseFloat(value) || 0
+          [field]: usdValue
         }
       }
     }));
