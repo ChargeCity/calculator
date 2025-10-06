@@ -13,6 +13,7 @@ import {
   Download,
   AlertCircle
 } from 'lucide-react';
+import { useCurrency } from '../contexts/CurrencyContext';
 
 const ROIResults = ({ results }) => {
   if (!results) {
