@@ -128,7 +128,7 @@ const ROIResults = ({ results }) => {
               <div className="flex justify-between items-center">
                 <span className="text-sm font-medium text-slate-600">Annual Costs</span>
                 <span className="font-semibold text-red-600">
-                  ${results.annualCosts.toLocaleString()}
+                  {formatCurrency(results.annualCosts)}
                 </span>
               </div>
               <Progress 
