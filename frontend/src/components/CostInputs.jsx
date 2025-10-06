@@ -109,12 +109,12 @@ const CostInputs = ({ costData, setCostData }) => {
 
           <div className="grid md:grid-cols-2 gap-6">
             <div>
-              <Label htmlFor="transformer">Transformer ($)</Label>
+              <Label htmlFor="transformer">Transformer ({getCurrencySymbol()})</Label>
               <Input
                 id="transformer"
                 type="number"
-                placeholder="25000"
-                value={costData.equipment.transformer || ''}
+                placeholder={formatCurrencyInput(25000).toFixed(0)}
+                value={formatCurrencyInput(costData.equipment.transformer || 0).toFixed(0)}
                 onChange={(e) => updateCostData('equipment', 'transformer', e.target.value)}
                 className="mt-1"
               />
