@@ -8,6 +8,7 @@ import { DollarSign, Users, TrendingUp, Clock } from 'lucide-react';
 import { useCurrency } from '../contexts/CurrencyContext';
 
 const RevenueInputs = ({ revenueData, setRevenueData }) => {
+  const { getCurrencySymbol, formatCurrencyInput, convertInputToUSD } = useCurrency();
   const updatePricing = (field, value) => {
     setRevenueData(prev => ({
       ...prev,
