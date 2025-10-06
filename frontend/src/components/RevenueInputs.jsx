@@ -5,6 +5,7 @@ import { Label } from './ui/label';
 import { Separator } from './ui/separator';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from './ui/select';
 import { DollarSign, Users, TrendingUp, Clock } from 'lucide-react';
+import { useCurrency } from '../contexts/CurrencyContext';
 
 const RevenueInputs = ({ revenueData, setRevenueData }) => {
   const updatePricing = (field, value) => {
