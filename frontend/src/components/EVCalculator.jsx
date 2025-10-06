@@ -158,13 +158,13 @@ const EVCalculator = () => {
                     <div className="bg-amber-50 p-4 rounded-lg">
                       <div className="text-sm text-amber-600 font-medium">Total Investment</div>
                       <div className="text-2xl font-bold text-amber-700">
-                        ${results.totalInvestment.toLocaleString()}
+                        {formatCurrency(results.totalInvestment)}
                       </div>
                     </div>
                     <div className="bg-purple-50 p-4 rounded-lg">
                       <div className="text-sm text-purple-600 font-medium">5-Year Profit</div>
                       <div className="text-2xl font-bold text-purple-700">
-                        ${results.fiveYearProfit.toLocaleString()}
+                        {formatCurrency(results.fiveYearProfit)}
                       </div>
                     </div>
                   </>
