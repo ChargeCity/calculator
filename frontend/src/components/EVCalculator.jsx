@@ -12,6 +12,7 @@ import { getMockCalculation } from '../utils/mockData';
 import { useCurrency } from '../contexts/CurrencyContext';
 
 const EVCalculator = () => {
+  const { formatCurrency } = useCurrency();
   const [activeTab, setActiveTab] = useState('costs');
   const [costData, setCostData] = useState({
     equipment: {
