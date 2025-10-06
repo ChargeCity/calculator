@@ -63,12 +63,12 @@ const CostInputs = ({ costData, setCostData }) => {
                   />
                 </div>
                 <div>
-                  <Label htmlFor="level2-cost">Unit Cost ($)</Label>
+                  <Label htmlFor="level2-cost">Unit Cost ({getCurrencySymbol()})</Label>
                   <Input
                     id="level2-cost"
                     type="number"
-                    placeholder="2500"
-                    value={costData.equipment.level2Chargers.unitCost || ''}
+                    placeholder={formatCurrencyInput(2500).toFixed(0)}
+                    value={formatCurrencyInput(costData.equipment.level2Chargers.unitCost || 0).toFixed(0)}
                     onChange={(e) => updateEquipmentData('level2Chargers', 'unitCost', e.target.value)}
                     className="mt-1"
                   />
