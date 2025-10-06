@@ -6,8 +6,10 @@ import { Badge } from './ui/badge';
 import CostInputs from './CostInputs';
 import RevenueInputs from './RevenueInputs';
 import ROIResults from './ROIResults';
+import CurrencySelector from './CurrencySelector';
 import { Calculator, Zap, DollarSign, TrendingUp } from 'lucide-react';
 import { getMockCalculation } from '../utils/mockData';
+import { useCurrency } from '../contexts/CurrencyContext';
 
 const EVCalculator = () => {
   const [activeTab, setActiveTab] = useState('costs');
