@@ -4,7 +4,7 @@ import json
 from typing import Dict, Optional
 from datetime import datetime, timedelta
 import logging
-from ..models.calculation import ExchangeRates, Currency
+from models.calculation import ExchangeRates, Currency
 
 logger = logging.getLogger(__name__)
 
