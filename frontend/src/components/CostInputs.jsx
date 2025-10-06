@@ -7,6 +7,7 @@ import { Plug, Wrench, Zap, Building } from 'lucide-react';
 import { useCurrency } from '../contexts/CurrencyContext';
 
 const CostInputs = ({ costData, setCostData }) => {
+  const { getCurrencySymbol, formatCurrencyInput, convertInputToUSD } = useCurrency();
   const updateCostData = (category, field, value) => {
     setCostData(prev => ({
       ...prev,
