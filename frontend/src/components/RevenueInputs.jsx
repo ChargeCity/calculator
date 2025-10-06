@@ -56,7 +56,7 @@ const RevenueInputs = ({ revenueData, setRevenueData }) => {
         <CardContent>
           <div className="grid md:grid-cols-2 gap-6">
             <div>
-              <Label htmlFor="level2-rate">Level 2 Rate ($/kWh)</Label>
+              <Label htmlFor="level2-rate">Level 2 Rate ({getCurrencySymbol()}/kWh)</Label>
               <Input
                 id="level2-rate"
                 type="number"
@@ -66,10 +66,10 @@ const RevenueInputs = ({ revenueData, setRevenueData }) => {
                 onChange={(e) => updatePricing('level2Rate', e.target.value)}
                 className="mt-1"
               />
-              <p className="text-sm text-slate-500 mt-1">Typical range: $0.20 - $0.35</p>
+              <p className="text-sm text-slate-500 mt-1">Typical range: {getCurrencySymbol()}0.20 - {getCurrencySymbol()}0.35</p>
             </div>
             <div>
-              <Label htmlFor="level3-rate">Level 3 Rate ($/kWh)</Label>
+              <Label htmlFor="level3-rate">Level 3 Rate ({getCurrencySymbol()}/kWh)</Label>
               <Input
                 id="level3-rate"
                 type="number"
@@ -79,15 +79,15 @@ const RevenueInputs = ({ revenueData, setRevenueData }) => {
                 onChange={(e) => updatePricing('level3Rate', e.target.value)}
                 className="mt-1"
               />
-              <p className="text-sm text-slate-500 mt-1">Typical range: $0.35 - $0.60</p>
+              <p className="text-sm text-slate-500 mt-1">Typical range: {getCurrencySymbol()}0.35 - {getCurrencySymbol()}0.60</p>
             </div>
             <div>
-              <Label htmlFor="membership-fee">Monthly Membership Fee ($)</Label>
+              <Label htmlFor="membership-fee">Monthly Membership Fee ({getCurrencySymbol()})</Label>
               <Input
                 id="membership-fee"
                 type="number"
                 placeholder="0"
-                value={revenueData.pricing.membershipFee || ''}
+                value={formatCurrencyInput(revenueData.pricing.membershipFee || 0).toFixed(0)}
                 onChange={(e) => updatePricing('membershipFee', e.target.value)}
                 className="mt-1"
               />
