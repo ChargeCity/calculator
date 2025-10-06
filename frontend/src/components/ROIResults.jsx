@@ -78,7 +78,7 @@ const ROIResults = ({ results }) => {
               <div>
                 <p className="text-purple-600 text-sm font-medium">Total Investment</p>
                 <p className="text-2xl font-bold text-purple-700">
-                  ${results.totalInvestment.toLocaleString()}
+                  {formatCurrency(results.totalInvestment)}
                 </p>
               </div>
               <DollarSign className="h-8 w-8 text-purple-600" />
@@ -92,7 +92,7 @@ const ROIResults = ({ results }) => {
               <div>
                 <p className="text-amber-600 text-sm font-medium">5-Year Profit</p>
                 <p className="text-2xl font-bold text-amber-700">
-                  ${results.fiveYearProfit.toLocaleString()}
+                  {formatCurrency(results.fiveYearProfit)}
                 </p>
               </div>
               <PieChart className="h-8 w-8 text-amber-600" />
